@@ -20,7 +20,7 @@
 
 # Análisis Competitivo
 `Listar qué alternativas a este proyecto existen. Estas alternativas pueden ser Online/Offline, se deben indicar 3 o 4 alternativas de cada tipo, y de cada una dar 3 ventajas y 3 desventajas.`
-## Folleto impreso (que se entrega tras la misa o en la secretaría)
+## - Folleto impreso (que se entrega tras la misa o en la secretaría)
 ### Ventajas
 - Acceso sin tecnología: No requiere celular, internet ni conocimientos digitales. Cualquier persona lo puede usar, incluyendo adultos mayores. 
 - Entrega directa: Puede ser entregado personalmente tras la misa, garantizando que la información llega. 
@@ -30,7 +30,7 @@
 - No centraliza información: Generalmente incluye solo datos de una parroquia, no permite buscar entre varias. 
 - Se pierde o desactualiza: Puede dañarse, perderse o quedar obsoleto si cambian los horarios y no se imprime uno nuevo.
 
-## Preguntar por medios de comunicación (whatsapp, llamadas, redes sociales) 
+## - Preguntar por medios de comunicación (whatsapp, llamadas, redes sociales) 
 ### Ventajas
 - Interacción directa: se pueden hacer preguntas específicas y obtener respuestas personalizadas. 
 - Versátil para resolver dudas: además de los horarios, se pueden consultar actividades, requisitos para sacramentos, etc. 
