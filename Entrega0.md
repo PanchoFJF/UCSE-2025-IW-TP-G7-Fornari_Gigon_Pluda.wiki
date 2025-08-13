@@ -1,6 +1,6 @@
 # Grupo 7
-Repo: https://github.com/PanchoFJF/UCSE-2025-IW-TP-G7-Fornari_Gigon_Pluda
-Integrantes: Fornari Francisco, Gigon Juan Manuel y Pluda Agustín
+- Repo: https://github.com/PanchoFJF/UCSE-2025-IW-TP-G7-Fornari_Gigon_Pluda
+- Integrantes: Fornari Francisco, Gigon Juan Manuel y Pluda Agustín
 
 ## Idea de aplicación:
 Aplicación web que centraliza y difunde los horarios de misas, adoraciones, confesiones y demás eventos parroquiales en la ciudad de Rafaela.
