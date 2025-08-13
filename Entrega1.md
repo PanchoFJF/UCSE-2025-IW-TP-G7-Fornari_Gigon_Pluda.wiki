@@ -1,19 +1,19 @@
 # Justificación del Proyecto
 Indicar de qué se trata, explicar el funcionamiento en general, qué se espera, cuál es la motivación. 
 
-## ¿De qué se trata el proyecto? 
+### ¿De qué se trata el proyecto? 
 - Es una aplicación web responsive para consultar horarios y ubicaciones de misas, adoraciones, confesiones y otros eventos parroquiales en Rafaela. 
 - Permite filtrar actividades por tipo, fecha y parroquia. 
 - No requiere registro, es decir, cualquier persona puede acceder desde su celular o computadora.
-## Explicación del funcionamiento 
+### Explicación del funcionamiento 
 - La web muestra los eventos del día ordenados por horario, con detalles como tipo de actividad, parroquia y notas (ej. “Misa + Adoración”). 
 - El usuario puede seleccionar otros días desde una grilla horizontal o calendario para ver actividades futuras. 
 - Al hacer clic en un evento, se accede a más información como ubicación, imágenes y detalles de la parroquia.
-## ¿Qué se espera de este proyecto? 
+### ¿Qué se espera de este proyecto? 
 - Que la comunidad católica de Rafaela tenga un sitio centralizado y accesible para consultar actividades litúrgicas y comunitarias. 
 - Facilitar la participación en eventos religiosos sin depender de redes sociales o contactos personales.
 - Mejorar la difusión de eventos especiales como bingos, retiros, encuentros juveniles, etc. 
-## ¿Cuál es la motivación del proyecto? 
+### ¿Cuál es la motivación del proyecto? 
 - Actualmente, la información está dispersa en redes sociales, estados de WhatsApp o carteleras físicas. 
 - No existe un sitio único donde se pueda consultar toda la actividad parroquial de forma clara y rápida. 
 - La aplicación busca centralizar esta información, eliminar barreras de acceso y fortalecer la vida comunitaria católica en Rafaela. 
