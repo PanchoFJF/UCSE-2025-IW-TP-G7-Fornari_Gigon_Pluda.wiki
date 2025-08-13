@@ -2,9 +2,9 @@
 Indicar de qué se trata, explicar el funcionamiento en general, qué se espera, cuál es la motivación. 
 
 ## ¿De qué se trata el proyecto? 
-	- Es una aplicación web responsive para consultar horarios y ubicaciones de misas, adoraciones, confesiones y otros eventos parroquiales en Rafaela. 
-	- Permite filtrar actividades por tipo, fecha y parroquia. 
-	- No requiere registro, es decir, cualquier persona puede acceder desde su celular o computadora.
+- Es una aplicación web responsive para consultar horarios y ubicaciones de misas, adoraciones, confesiones y otros eventos parroquiales en Rafaela. 
+- Permite filtrar actividades por tipo, fecha y parroquia. 
+- No requiere registro, es decir, cualquier persona puede acceder desde su celular o computadora.
 ## Explicación del funcionamiento 
 	- La web muestra los eventos del día ordenados por horario, con detalles como tipo de actividad, parroquia y notas (ej. “Misa + Adoración”). 
 	- El usuario puede seleccionar otros días desde una grilla horizontal o calendario para ver actividades futuras. 
