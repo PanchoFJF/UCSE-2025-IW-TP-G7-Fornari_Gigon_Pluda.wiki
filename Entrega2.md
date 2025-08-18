@@ -5,4 +5,4 @@
 <img width="75%" height="75%" alt="Flujos Ing Web - Paginas" src="https://github.com/user-attachments/assets/3651b3d5-22de-43b9-9f1d-9718077d744b" />
 
 ## Diagrama de flujo de estados
-<img width="75%" height="75%" alt="Flujos Ing Web - Estados" src="https://github.com/user-attachments/assets/a6eb0e9e-e375-4eb1-8377-24c44af2d694" />
+<img width="65%" height="65%" alt="Flujos Ing Web - Estados" src="https://github.com/user-attachments/assets/a6eb0e9e-e375-4eb1-8377-24c44af2d694" />
