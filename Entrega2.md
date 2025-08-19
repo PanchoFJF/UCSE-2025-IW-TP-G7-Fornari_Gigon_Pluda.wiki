@@ -2,7 +2,7 @@
 - [URL_servidor](https://parroquia-ingweb.onrender.com/)
 - [URL_admin](https://parroquia-ingweb.onrender.com/admin)
 - [URL_signup](https://parroquia-ingweb.onrender.com/accounts/signup)
-. [URL_login](https://parroquia-ingweb.onrender.com/accounts/login)
+- [URL_login](https://parroquia-ingweb.onrender.com/accounts/login)
 - [URL_privada](https://parroquia-ingweb.onrender.com/dashboard)
 
 ## Diagrama de flujo de páginas
