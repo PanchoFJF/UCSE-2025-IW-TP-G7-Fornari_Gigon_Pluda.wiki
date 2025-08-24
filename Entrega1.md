@@ -81,35 +81,43 @@
 `Especificar los tipos o clases de usuarios que poseerán, según el uso que hacen del sitio. Las clases de usuario que se podrían identificar en la página son: `
 - Fieles Activos: Personas que buscan consultar horarios de misas y adoraciones de forma rápida, sin depender de redes sociales. 
 - Jóvenes Católicos: Personas que están interesados en grupos juveniles, confesiones y actividades comunitarias. 
-- Asesores Parroquiales: Coordinadores o encargados que necesitan difundir actividades o eventos especiales a toda la comunidad. 
+- Asesores Parroquiales: Coordinadores o encargados que necesitan difundir actividades o eventos especiales a toda la comunidad.
+- Administrador del Sitio: Personas que se encargan de gestionar las noticias y eventos que se publican en la pagina, esto también significa que pueden borrarlas o editarlas.
 
 ## Perfiles de usuarios
 `Elaborar 3 ejemplos de las personas que nos interesan que accedan, y sus motivaciones para hacerlo.`
-- Marta (52 años): Marta asiste a misa diariamente. Ella usa la página para conocer las misas disponibles en la ciudad, le parece más cómodo que ir buscando las redes sociales de las parroquias una por una para saber. 
-- Pablo (21 años): Estudiante universitario recién llegado a Rafaela desde Humberto. Está interesado en participar en actividades religiosas como misas y adoraciones, pero al no conocer la ciudad, desconoce los horarios y lugares disponibles. Alguien le recomienda la página y la utiliza para informarse sobre las actividades parroquiales vigentes, lo que le permite 
-integrarse más fácilmente a la vida comunitaria local. 
-- Esteban (27 años): Esteban coordina las comunicaciones de su parroquia. Solicita a los administradores del sitio la carga de anuncios para la misa especial del fin de semana y garantizar su difusión. 
+- Marta (52 años): Marta asiste a misa diariamente. Tiene un nivel muy bajo de conocimientos tecnológicos y accede a la pagina únicamente desde su celular. Ella usa la página para conocer las misas disponibles en la ciudad, le parece más cómodo que ir buscando las redes sociales de las parroquias una por una para saber. 
+- Pablo (21 años): Estudiante universitario recién llegado a Rafaela desde Humberto. Tiene un nivel medio de conocimiento técnico, y utiliza la pagina principalmente desde su computadora. Está interesado en participar en actividades religiosas como misas y adoraciones, pero al no conocer la ciudad, desconoce los horarios y lugares disponibles. Por suerte, alguien le recomendó la página y la utiliza para informarse sobre las actividades parroquiales vigentes, lo que le permite integrarse más fácilmente a la vida comunitaria local.
+- Esteban (27 años): Esteban coordina las comunicaciones de su parroquia. Tiene un nivel medio de conocimiento técnico y accede a la pagina principalmente desde su celular. Solicita a los administradores del sitio la carga de anuncios para la misa especial del fin de semana y garantizar su difusión.
 
 # Escenarios de uso
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio. 
 
-## Escenario 1
+## Escenario 1-a
 - Necesidad/Motivación: Un usuario tiene un compromiso a la misma hora que la misa de su parroquia habitual y no sabe si existe otro horario disponible. Quiere asistir a alguna misa sin cancelar lo demás. 
 - Pasos en el sitio:  
 	1. Entra a la página principal donde se muestran los eventos del día. 
 	2. Filtra por “Misa”. 
 	3. Localiza un horario de misa que no coincida con su otro compromiso. 
 
-## Escenario 2
+## Escenario 1-b
 - Necesidad/Motivación: Una persona desea ofrecer sus reflexiones diarias frente al Santísimo y busca el momento más cercano para participar sin tener que esperar demasiado.  
 - Pasos en el sitio:  
 	1. Entra a la página principal donde se muestran los eventos del día. 
 	2. Filtra por “Adoración”. 
 	3. Localiza esta actividad más próxima en el tiempo.
 
-## Escenario 3
+## Escenario 2
 - Necesidad/Motivación: Un amigo le pide a alguien que le avise cuando hay actividades de la iglesia. Accede al sitio y le avise si hay actividades. 
 - Pasos en el sitio: 
 	1. Accede a noticias 
 	2. Consulta si hay eventos próximamente 
-	3. Copia el enlace directo o toma una captura de pantalla de los horarios. 
+	3. Copia el enlace directo o toma una captura de pantalla de los horarios.
+
+## Escenario 3
+- Necesidad/Motivación: Un coordinador de una parroquia quiere publicar un aviso de una nueva actividad.
+- Pasos en el sitio: 
+	1. Entrar a la pagina principal
+	2. Click en "Añadir"
+	3. Ingresar todos los datos necesarios para poder hacer la publicación.
+        4. Click en "Publicar"
