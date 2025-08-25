@@ -92,7 +92,7 @@
 # Escenarios de uso
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio. 
 
-## Escenario 1-a
+## Escenario 1
 - Necesidad/Motivación: Un usuario tiene un compromiso a la misma hora que la misa de su parroquia habitual y no sabe si existe otro horario disponible. Quiere asistir a alguna misa sin cancelar lo demás. 
 - Pasos en el sitio:  
 	1. Entra a la página principal donde se muestran los eventos del día. 
