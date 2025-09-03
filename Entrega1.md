@@ -18,6 +18,8 @@
 - No existe un sitio único donde se pueda consultar toda la actividad parroquial de forma clara y rápida. 
 - La aplicación busca centralizar esta información, eliminar barreras de acceso y fortalecer la vida comunitaria católica en Rafaela.
 
+---
+
 # Análisis Competitivo
 `Listar qué alternativas a este proyecto existen. Estas alternativas pueden ser Online/Offline, se deben indicar 3 o 4 alternativas de cada tipo, y de cada una dar 3 ventajas y 3 desventajas.`
 ## 1. Folleto impreso (que se entrega tras la misa o en la secretaría)
@@ -75,6 +77,8 @@
 - Puede no tener la información actualizada al momento de la consulta.
 - Es posible que no conozca todos los horarios o actividades de todas las parroquias.
 - Podría demorar en responder, especialmente si no está seguro. 
+
+---
 
 # Identificación de usuarios
 ## Clases de usuarios
