@@ -16,8 +16,7 @@ El sistema permitirá que los usuarios autorizados puedan registrar nuevas activ
 ---
 
 ## 2️⃣ Listado de actividades con filtros  
-Se podrán consultar las actividades cargadas aplicando al menos **tres filtros de búsqueda** (ejemplo: por parroquia, por fecha, por tipo de actividad).  
-Esto permitirá mejorar la experiencia del usuario al facilitar el acceso a la información de manera más ágil.  
+Se podrán consultar las actividades cargadas aplicando al menos **tres filtros de búsqueda** (ejemplo: por parroquia, por día, por tipo de actividad).  
 
 **Ejemplo de interfaz:**  
 ![Listado de actividades con filtros](https://github.com/user-attachments/assets/c5a9043b-424f-4618-9b24-80839f0e496c)
