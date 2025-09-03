@@ -1,6 +1,6 @@
 # 📌 Detalle de Funcionalidad – Grupo 07
 
-## El sistema permitirá gestionar actividades de las parroquias, brindando la posibilidad de:
+### El sistema permitirá gestionar actividades de las parroquias, brindando la posibilidad de:
 1. Cargar nuevas actividades con imágenes asociadas.  
 2. Listar actividades aplicando al menos tres filtros distintos.  
 3. Visualizar en detalle cada actividad desde la lista.  
