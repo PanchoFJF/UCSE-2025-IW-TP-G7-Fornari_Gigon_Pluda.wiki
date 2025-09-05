@@ -116,6 +116,6 @@ Detallar los 3 escenarios de uso principales, explicando la necesidad/motivació
     1. Entrar a la pagina principal
     2. Se dirige a su pestaña de administrador  
     3. Click en "Añadir"
-    4. Revisa Ingresan los datos necesarios para poder hacer la publicación
+    4. Ingresan los datos necesarios para poder hacer la publicación
     5. Repite el proceso por cada actividad/misa  
     6. Click en "Publicar"
