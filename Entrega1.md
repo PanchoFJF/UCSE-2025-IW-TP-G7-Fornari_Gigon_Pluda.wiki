@@ -85,7 +85,7 @@
 `Especificar los tipos o clases de usuarios que poseerán, según el uso que hacen del sitio. Las clases de usuario que se podrían identificar en la página son: `
 - Jovenes Católicos: Personas que buscan consultar horarios de misas, grupos juveniles, confesiones, actividades comunitarias y adoraciones de forma rápida, sin depender de redes sociales. 
 - Asesores Parroquiales: Coordinadores o encargados que necesitan difundir actividades o eventos especiales a toda la comunidad.
-- Administrador del Sitio: Personas que se encargan de gestionar las noticias y eventos que se publican en la pagina, esto también significa que pueden borrarlas o editarlas, gestionan usuarios, permisos y aceptan o rechazan la creación de iglesias.
+- Administrador del Sitio: Personas que se encargan de gestionar las noticias y eventos que se publican en la pagina, esto también significa que pueden borrarlas o editarlas, gestionar usuarios, permisos y aceptan o rechazan la creación de iglesias.
 
 ## Perfiles de usuarios
 `Elaborar 3 ejemplos de las personas que nos interesan que accedan, y sus motivaciones para hacerlo.`
