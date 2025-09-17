@@ -7,25 +7,25 @@
 
 ---
 
-## 1️⃣ Cargar actividades de parroquias (incluyendo imágenes)  
-El sistema permitirá que los usuarios autorizados puedan registrar nuevas actividades de las parroquias, adjuntando información y una imagen ilustrativa.  
+## 1️⃣ Notificación por mail de la nueva noticia (solo parroquias suscriptas) 
+Cuando se publique una nueva noticia en una parroquia, el sistema enviará un correo automáticamente a todos los usuarios suscriptos a esa parroquia, manteniéndolos informados.
 
 **Ejemplo de interfaz:**  
-![Carga de actividades](https://github.com/user-attachments/assets/82011f76-b813-4147-98b8-f7eeabb52732)
+![]()
 
 ---
 
-## 2️⃣ Listado de actividades con filtros  
-Se podrán consultar las actividades cargadas aplicando al menos **tres filtros de búsqueda** (ejemplo: por parroquia, por día, por tipo de actividad).  
+## 2️⃣ Administración colaborativa de parroquias (otorgar permisos)
+Un administrador principal de la parroquia podrá designar a otros usuarios como administradores, permitiendo el trabajo colaborativo en la gestión de actividades y noticias.
 
 **Ejemplo de interfaz:**  
-![Listado de actividades con filtros](https://github.com/user-attachments/assets/c5a9043b-424f-4618-9b24-80839f0e496c)
+![]()
 
 ---
 
-## 3️⃣ Visualización del detalle de cada actividad  
-Desde el listado, el usuario podrá ingresar al detalle de una actividad específica para ver toda la información disponible (descripción, imagen, fecha, parroquia, etc.).  
+## 3️⃣ Revisión de noticias antes de su publicación
+Las noticias creadas por usuarios comunes quedarán en estado "pendiente" y deberán ser aprobadas por un administrador de la parroquia antes de ser visibles para el público.
 
 **Ejemplo de interfaz:**  
-![Detalle de actividad](https://github.com/user-attachments/assets/775ad2bf-161c-40d0-a0ea-db776a618efb)
+![]()
 
