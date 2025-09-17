@@ -1,9 +1,9 @@
 # Detalle de Funcionalidad 2 – Grupo 07
 
 ### El sistema permitirá gestionar actividades de las parroquias, brindando la posibilidad de:
-1. Cargar nuevas actividades con imágenes asociadas.  
-2. Listar actividades aplicando al menos tres filtros distintos.  
-3. Visualizar en detalle cada actividad desde la lista.  
+1. Poder suscribirse a una parroquia y cuando suban noticias, que llegue un mail avisando.
+2. Que el admin de la parroquia pueda agregar a otros usuarios como admins de la misma parroquia.
+3. Al crear una noticia asociada a una parroquia, queda pendiente de revisión por un admin de la parroquia antes de publicarse.
 
 ---
 
