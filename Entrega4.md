@@ -27,5 +27,5 @@ Un administrador principal de la parroquia podrá designar a otros usuarios como
 Las noticias creadas por usuarios comunes quedarán en estado "pendiente" y deberán ser aprobadas por un administrador de la parroquia antes de ser visibles para el público.
 
 **Ejemplo de interfaz:**  
-![]()
+![Gestión de publicaciones](https://github.com/user-attachments/assets/d3e04834-f1af-40a2-87de-c70707f90a72)
 
