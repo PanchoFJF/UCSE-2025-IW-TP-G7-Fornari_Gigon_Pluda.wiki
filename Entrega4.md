@@ -19,7 +19,7 @@ Cuando se publique una nueva noticia en una parroquia, el sistema enviará un co
 Un administrador principal de la parroquia podrá designar a otros usuarios como administradores, permitiendo el trabajo colaborativo en la gestión de actividades y noticias.
 
 **Ejemplo de interfaz:**  
-![]()
+![Gestión de Permisos](https://github.com/user-attachments/assets/371e094c-53ae-46ff-929b-932f98b1487e)
 
 ---
 
