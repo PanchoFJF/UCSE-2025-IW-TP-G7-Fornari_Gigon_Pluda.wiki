@@ -11,7 +11,7 @@
 Cuando se publique una nueva noticia en una parroquia, el sistema enviará un correo automáticamente a todos los usuarios suscriptos a esa parroquia, manteniéndolos informados.
 
 **Ejemplo de interfaz:**  
-![Correo](<img width="1038" height="458" alt="image" src="https://github.com/user-attachments/assets/9749361a-d41b-4333-ac6a-da507375abdc" />)
+![Correo](https://github.com/user-attachments/assets/9749361a-d41b-4333-ac6a-da507375abdc)
 
 ---
 
